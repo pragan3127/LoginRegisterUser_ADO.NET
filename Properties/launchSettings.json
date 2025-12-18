@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Login By using ADO .NET": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
